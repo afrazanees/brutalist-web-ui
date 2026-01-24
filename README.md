@@ -1,2 +1,9 @@
-# brutalist-web-ui
-Brutalist-style web UI built with HTML, CSS, and JavaScript.
+# DORKSENSE
+
+Brutalist mockup website  
+Anti-design experiment • Ugly on purpose
+
+Just a static HTML/CSS/JS playground.
+
+Made for the vibes.  
+Feel free to steal / ruin / improve.
